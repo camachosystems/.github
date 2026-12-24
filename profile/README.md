@@ -1,23 +1,39 @@
 # Camacho Systems
 
-Makers of **[ExposureSpan](https://exposurespan.com)** — a self-hosted vulnerability assessment and reporting platform built for MSPs and internal IT teams.
+Makers of **[ExposureSpan](https://exposurespan.com)** — self-hosted vulnerability management and automated security QBR reporting for MSPs and internal IT teams.
+
+## 📦 Free Open-Source Templates
+
+- **[msp-security-qbr-template](https://github.com/camachosystems/msp-security-qbr-template)** — a free Markdown template for MSP security QBR reports, with multi-framework compliance evidence checklists.
 
 ## What ExposureSpan Does
 
-- **Self-hosted by default:** Run credentialed and uncredentialed scans across internal networks, external IPs, Windows and Linux hosts, and web applications using lightweight outbound-only workers. Scan data stays on your own instance unless you configure it otherwise.
-- **Executive & QBR reporting:** Generate branded PDF and HTML reports in English or Spanish, plus automated quarterly QBR PDFs covering verified fixes, open issues, inconclusive retests, and completed scan campaigns.
-- **Compliance evidence mapping:** Map technical findings to **CIS Controls v8**, **NIST CSF 2.0**, **PCI DSS 4.0.1**, **ISO/IEC 27001:2022 Annex A**, and **NIS2**.
-- **Built for MSPs and internal IT:** Manage multiple clients with client-scoped portal sharing, or run a single-organization deployment with flat, predictable licensing and no per-asset fees.
-
-## Status
-
-Currently in **private pre-release** on **Windows and Linux** (macOS coming in v1.0). Source repositories are private.
+- **Self-hosted scanning:** Scan internal networks, external IPs, Windows and Linux hosts, and web apps with credentialed or uncredentialed scans. Lightweight outbound-only workers mean scan data stays on your self-hosted instance.
+- **Platforms:** Windows and Linux today; macOS coming in v1.0.
+- **Reporting:** Branded PDF and HTML reports in English or Spanish, plus automatic quarterly QBR PDFs.
+- **Built for MSPs and internal IT:** Multi-client MSP management with client-scoped portal sharing.
+- **Compliance evidence mapping:** **CIS Controls v8**, **NIST CSF 2.0**, **PCI DSS 4.0.1**, **ISO/IEC 27001:2022 Annex A**, and **NIS2**. ExposureSpan provides supporting evidence, not certification.
+- **Pricing:** Flat subscription with no per-asset fees.
 
 ## Links
 
-- Website: [exposurespan.com](https://exposurespan.com)
-- For MSPs: [exposurespan.com/for-msps](https://exposurespan.com/for-msps)
-- For IT Teams: [exposurespan.com/for-it-teams](https://exposurespan.com/for-it-teams)
-- Compliance Mapping: [exposurespan.com/compliance](https://exposurespan.com/compliance)
-- Contact: `info@exposurespan.com`
-- Social: [X](https://x.com/ExposureSpan) · [LinkedIn](https://www.linkedin.com/company/exposurespan) · [YouTube](https://www.youtube.com/channel/UC6yeiFH85OT0xr_j31Bb5YA)
+- 🌐 Website: [exposurespan.com](https://exposurespan.com)
+- ✉️ Contact: [info@exposurespan.com](mailto:info@exposurespan.com)
+- 𝕏 [X / Twitter](https://x.com/ExposureSpan)
+- 💼 [LinkedIn](https://www.linkedin.com/company/exposurespan)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
