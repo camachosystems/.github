@@ -12,16 +12,17 @@ Makers of **[ExposureSpan](https://exposurespan.com)** — self-hosted vulnerabi
 
 ## What ExposureSpan Does
 
-- **Self-hosted scanning:** Scan internal networks, external IPs, Windows and Linux hosts, and web apps with credentialed or uncredentialed scans. Lightweight outbound-only workers mean scan data stays on your self-hosted instance.
-- **Platforms:** Windows and Linux today; macOS coming in v1.0.
+- **Self-hosted scanning:** Scan internal networks, external IPs, Windows, Linux, and macOS hosts, and web apps with credentialed or uncredentialed scans. Also check network devices, Active Directory, Microsoft 365, Kubernetes, and AWS, Azure, and Google Cloud accounts. Lightweight outbound-only workers mean scan data stays on your self-hosted instance.
+- **Platforms:** The core runs on Windows and Linux. Scanners run on Windows, Linux, and macOS 13 or later, on Intel and Apple silicon. Mac computers can be checked by logging in over SSH, with the Mac check program, or by a scanner installed on the Mac.
 - **Reporting:** Branded PDF and HTML reports in English or Spanish, plus automatic quarterly QBR PDFs.
 - **Built for MSPs and internal IT:** Multi-client MSP management with client-scoped portal sharing.
-- **Compliance evidence mapping:** **CIS Controls v8**, **NIST CSF 2.0**, **PCI DSS 4.0.1**, **ISO/IEC 27001:2022 Annex A**, and **NIS2**. ExposureSpan maps findings and verified retests as supporting evidence for reviews and audit preparation.
+- **Compliance evidence mapping:** ExposureSpan maps findings to 12 frameworks: **CIS Controls v8**, **NIST CSF 2.0**, **ISO/IEC 27001:2022 Annex A**, **NIST SP 800-53 Rev. 5**, **PCI DSS 4.0.1**, **HIPAA Security Rule**, **FTC Safeguards Rule**, **NIST SP 800-171 Rev. 2 / CMMC Level 2**, **NIST SP 800-171 Rev. 3**, **NIS2**, **Cyber Essentials**, and **Essential Eight**. It also includes verified retests as supporting evidence for reviews and audit preparation.
 - **Pricing:** Flat subscription with no per-asset fees.
 
 ## Links
 
 - 🌐 Website: [exposurespan.com](https://exposurespan.com)
+- [Free scanner cost and compliance calculator](https://exposurespan.com/calculator)
 - ✉️ Contact: [info@exposurespan.com](mailto:info@exposurespan.com)
 - 𝕏 [X / Twitter](https://x.com/ExposureSpan)
 - 💼 [LinkedIn](https://www.linkedin.com/company/exposurespan)
